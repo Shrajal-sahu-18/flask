@@ -11,4 +11,5 @@ def login():
     if request.method == "POST":
         print("Mehtod is Post")
         username = request.form["username"]
+        password = request.form["password"]
     
