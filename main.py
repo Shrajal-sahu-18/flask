@@ -10,4 +10,5 @@ def hello_world():
 def login():
     if request.method == "POST":
         print("Mehtod is Post")
+        username = request.form["username"]
     
