@@ -12,4 +12,5 @@ def login():
         print("Mehtod is Post")
         username = request.form["username"]
         password = request.form["password"]
+        return f"<p>Welcome {username}!</p>"
     
